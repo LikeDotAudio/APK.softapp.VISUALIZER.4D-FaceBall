@@ -12,4 +12,4 @@ Is `VISUALIZER.4D-FaceBall` deployed? Written by `.apk.scripts/smoke.py` from th
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/VISUALIZER/VISUALIZER.4D-FaceBall`
 
-<!-- smoke:sig 4d2efe5c6e14 since 2026-10-30 12:51 EDT -->
+<!-- smoke:sig 3a543f16c660 since 2026-10-30 12:51 EDT -->
