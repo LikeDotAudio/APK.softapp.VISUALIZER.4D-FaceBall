@@ -8,19 +8,7 @@
   "kind": "visualizer",
   "class": "execution",
   "app": "APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/faceball",
-  "arraysIn": [
-    "time_series_trajectories",
-    "envelope_points"
-  ],
-  "dataOut": [
-    "trajectory_frame",
-    "active_sample_node"
-  ],
-  "dataChannels": [
-    "APK.audio/Gui/Display/Scanalyzer_4D",
-    "apkos/scanalyzer/handoff"
-  ],
-  "description": "EXECUTION: DEVICE UNDER TEST \u2014 Animated time-dimension spatial cloud. Samples move through space by acoustic envelope trajectory over time.",
+  "description": "EXECUTION: DEVICE UNDER TEST \u2014 The 4D cloud: three acoustic axes plus category as geometry, each sample pulled toward one of the 32 faces of a truncated icosahedron by its response class, with a blendshape inspector driven by per-transient ADSR slices.",
   "topic": "APK.audio/Gui/Display/Scanalyzer_4D",
   "autostart": false
 }
