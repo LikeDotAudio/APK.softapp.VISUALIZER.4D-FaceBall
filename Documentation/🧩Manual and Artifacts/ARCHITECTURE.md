@@ -1,34 +1,10 @@
-# VISUALIZER.4D-FaceBall architecture
+# Architecture — VISUALIZER.4D-FaceBall
 
-## Using it
-
-Open the Scanalyzer "4D Face Ball Visualizer" screen from the OS desktop window **Scanalyzer 4D**, or browse to
-
-```
-APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/faceball
-```
-
-on a host serving the built Scanalyzer. Without `?solo=1` the full app opens on the same tab, with
-its own header and tab strip.
-
-## Files
-
-| File | Role |
+| Piece | Where |
 |---|---|
-| `display.json` | The manifest: `id` `Scanalyzer_4D`, `group` Scanalyzer, `subGroup` 2 · Views, `stage` 10, `kind` `visualizer`, `route` `#/scanalyzer-4d` (the OS window it points at), `topic` `APK.audio/Gui/Display/Scanalyzer_4D` |
-| `README.md` | Front door |
+| The window | `PODS/POD.THIN/OS/Scanalyzer 4D/display.json` — id `Scanalyzer_4D`, topic `APK.audio/Gui/Display/Scanalyzer_4D` |
+| What it opens | the page `APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/faceball` |
+| This folder's tile | generated: that display's `"launcher": "APK:Softapps/VISUALIZER/VISUALIZER.4D-FaceBall"`, read by `launcher_mirrors()` and used by `walk_project()` as the manifest of a folder with no `display.json` of its own (`PODS/POD.THIN/WEB.OsApi/SRC/server.py`) |
+| Snapshot | `PODS/POD.THIN/OS/system/project-apps.json`, written by `PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/build_os_manifests.py` |
 
-The Scanalyzer's hub folder `SCANALYZER.Like.audio/08_VISUALIZERS/` links back to this folder with a
-symlink.
-
-## How the screen is reached
-
-```
-OS desktop window "Scanalyzer 4D"
-  └─ iframe APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html
-        ?solo=1        → soloWindow.ts: hide header/tabs, hand-offs go to the shell
-        #/faceball      → App.tsx tabFromHash() → FaceBallTab/FaceBallTab.tsx
-Launcher (project-apps.json) → this folder, a pointer (`route` `#/scanalyzer-4d`) → OS.launchApp opens the window above
-```
-
-The screen's code, data and tests live in `PODS/POD.THIN/Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front`; see that repository's own wiki.
+The match is on the portal path as a suffix of the walked path, so the same `launcher` finds this folder in a checkout (`PODS/POD.THIN/Softapps/VISUALIZER/VISUALIZER.4D-FaceBall`) and in the image (`Softapps/VISUALIZER/VISUALIZER.4D-FaceBall`).
