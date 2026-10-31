@@ -7,6 +7,6 @@ How to use it and how it is built.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [ARCHITECTURE.md](ARCHITECTURE.md) | VISUALIZER.4D-FaceBall architecture |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — VISUALIZER.4D-FaceBall |
 | [SMOKE.md](SMOKE.md) | Smoke test — VISUALIZER.4D-FaceBall |
 <!-- /wiki:index -->
