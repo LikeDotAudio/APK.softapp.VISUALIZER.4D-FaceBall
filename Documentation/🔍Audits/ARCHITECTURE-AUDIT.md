@@ -26,5 +26,5 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 
 ## Findings
 1. **Good: one source.** The tile comes from `OS/Scanalyzer 4D/display.json`. This folder holds no manifest, after the copy drifted and was removed (LOOSE-softapps-12-softapp-folders).
-2. **Good: the change path is written down.** "Edit `PODS/POD.THIN/OS/Scanalyzer 4D/display.json` … then regenerate the Launch Pad snapshot (`python3 PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/build_os_manifests.py`)" (README).
+2. **Good: the change path is written down.** "Edit `PODS/POD.THIN/OS/Scanalyzer 4D/display.json` … then regenerate the Launch Pad snapshot (`python3 PODS/POD.THIN/WEB.OsApi/SRC/build_os_manifests.py`)" (README).
 3. **Pattern to copy.** VISUALIZER.Simple-Data-Graphing and VISUALIZER.5D-MultiVector followed this shape on 2026-10-30 (their duplicate manifests are gone).
