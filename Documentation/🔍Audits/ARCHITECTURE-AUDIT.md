@@ -12,7 +12,7 @@ A Softapp launcher *place*: a README and its wiki, with no manifest and no code.
 |---|---|---|
 | OS display `Scanalyzer 4D` | names this folder as its `launcher`; the one source of the tile | Customer of OS (Conformist) |
 | WEB.OsApi `launcher_mirrors()`/`walk_project()` | generates the tile | Conformist |
-| SCANALYZER.Like.audio | the framed screen; its `08_VISUALIZERS/` hub symlinks here | (pointer) |
+| SCANALYZER.Like.audio | the framed screen; its `SUITE/suite.json` lists this folder (the `08_VISUALIZERS` symlink is gone, `1dc4f43`) | (data pointer) |
 
 ## Scorecard
 | Category | Score (0–3) | Finding |
