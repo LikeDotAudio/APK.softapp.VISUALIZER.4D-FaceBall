@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — VISUALIZER.4D-FaceBall |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.VISUALIZER.4D-FaceBall — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — VISUALIZER.4D-FaceBall |
 <!-- /wiki:index -->
