@@ -7,5 +7,6 @@ The principles this code keeps, each pointed at the code that keeps it.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [PRINCIPLES.md](PRINCIPLES.md) | Principles — VISUALIZER.4D-FaceBall |
+| [CHARACTER.md](CHARACTER.md) | VISUALIZER.4D-FaceBall character |
+| [PRINCIPLES.md](PRINCIPLES.md) | Principles, VISUALIZER.4D-FaceBall |
 <!-- /wiki:index -->
